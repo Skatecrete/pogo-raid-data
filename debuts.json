@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-02 14:50:44",
+  "last_updated": "2026-12-03 19:16:54",
   "debuts": [
+    {
+      "event_name": "Winter Holiday 2026",
+      "event_date": "December 22nd - December 28th 2026",
+      "new_pokemon": [
+        "Tangela (Holidays 2026)",
+        "Tangrowth (Holidays 2026)",
+        "Wooper (Paldean Form - Holiday 2026)",
+        "Clodsire (Holidays 2026)"
+      ],
+      "new_shiny": [
+        "Rolycoly",
+        "Carkol",
+        "Coalossal"
+      ],
+      "pokemon_images": {
+        "Tangela (Holidays 2026)": "https://www.serebii.net/pokemongo/pokemon/114-holiday2026.png",
+        "Tangrowth (Holidays 2026)": "https://www.serebii.net/pokemongo/pokemon/465-holiday2026.png",
+        "Wooper (Paldean Form - Holiday 2026)": "https://www.serebii.net/pokemongo/pokemon/194-holiday2026.png",
+        "Clodsire (Holidays 2026)": "https://www.serebii.net/pokemongo/pokemon/980-holiday2026.png",
+        "Rolycoly": "https://www.serebii.net/pokemongo/pokemon/shiny/837.png",
+        "Carkol": "https://www.serebii.net/pokemongo/pokemon/shiny/838.png",
+        "Coalossal": "https://www.serebii.net/pokemongo/pokemon/shiny/839.png"
+      },
+      "event_type": "global"
+    },
     {
       "event_name": "Tropical Paradise",
       "event_date": "December 1st - 7th 2026",
