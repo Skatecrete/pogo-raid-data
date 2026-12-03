@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-02 01:59:09",
+  "last_updated": "2026-12-03 06:55:21",
   "error": false,
-  "total": 7,
+  "total": 8,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -238,6 +238,29 @@
         }
       ],
       "silphco_price": 3.0
+    },
+    {
+      "box_name": "Pok\u00e9mon GO Tour 2027 Ultra Ticket Box",
+      "in_store_price": 14.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle1.sprite.b-a1f81b732c06/w384.webp",
+      "items": [
+        {
+          "name": "Pok\u00e9mon GO Tour 2027 Ticket",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_16-0bcfb029d9a1/w128.webp"
+        },
+        {
+          "name": "Premium Battle Pass",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
+        },
+        {
+          "name": "Egg Incubator",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_incubator_basic-12b107ebf517/w128.webp"
+        }
+      ],
+      "silphco_price": 9.0
     }
   ]
 }
