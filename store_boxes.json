@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-05 07:21:54",
+  "last_updated": "2026-12-05 20:17:21",
   "error": false,
-  "total": 8,
+  "total": 7,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -187,24 +187,6 @@
         }
       ],
       "silphco_price": 5.5
-    },
-    {
-      "box_name": "Gigantamax Inteleon Max Battle Day Ultra Ticket Box",
-      "in_store_price": 4.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle2.sprite.d-25fd09b937a9/w384.webp",
-      "items": [
-        {
-          "name": "Gigantamax Inteleon Max Battle Day Ticket",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_01-f0541b3edcf1/w128.webp"
-        },
-        {
-          "name": "Max Particles",
-          "count": 800,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_mp-9b405a6feb9f/w128.webp"
-        }
-      ],
-      "silphco_price": 3.0
     },
     {
       "box_name": "GO Pass Deluxe: Tropical Paradise",
