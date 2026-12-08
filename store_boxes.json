@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08 01:46:41",
+  "last_updated": "2026-12-08 18:03:23",
   "error": false,
-  "total": 11,
+  "total": 8,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -58,44 +58,6 @@
         }
       ],
       "silphco_price": 3.0
-    },
-    {
-      "box_name": "GO Pass Deluxe: Tropical Paradise + 6 Ranks",
-      "in_store_price": 6.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w384.webp",
-      "items": [
-        {
-          "name": "GO Pass Deluxe: Tropical Paradise",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w128.webp"
-        },
-        {
-          "name": "+6 Ranks",
-          "count": 600,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_01-4519eced2d84/w128.webp"
-        },
-        {
-          "name": "Ultra Ball",
-          "count": 10,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
-        },
-        {
-          "name": "Max Revive",
-          "count": 5,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
-        },
-        {
-          "name": "Premium Battle Pass",
-          "count": 2,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
-        },
-        {
-          "name": "Max Potion",
-          "count": 5,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
-        }
-      ],
-      "silphco_price": 4.5
     },
     {
       "box_name": "GO Pass Deluxe: Collaboration Celebration Event Ultra Box",
@@ -253,77 +215,6 @@
           "name": "GO Pass Deluxe: Collaboration Celebration Event",
           "count": 1,
           "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0263-31c1e2c017e8/w128.webp"
-        },
-        {
-          "name": "Ultra Ball",
-          "count": 10,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
-        },
-        {
-          "name": "Max Revive",
-          "count": 5,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
-        },
-        {
-          "name": "Premium Battle Pass",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
-        },
-        {
-          "name": "Max Potion",
-          "count": 5,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
-        }
-      ],
-      "silphco_price": 3.0
-    },
-    {
-      "box_name": "GO Pass Deluxe: Tropical Paradise Ultra Box",
-      "in_store_price": 8.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w384.webp",
-      "items": [
-        {
-          "name": "GO Pass Deluxe: Tropical Paradise",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w128.webp"
-        },
-        {
-          "name": "+6 Ranks",
-          "count": 600,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_01-4519eced2d84/w128.webp"
-        },
-        {
-          "name": "Ultra Ball",
-          "count": 20,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
-        },
-        {
-          "name": "Max Revive",
-          "count": 10,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
-        },
-        {
-          "name": "Premium Battle Pass",
-          "count": 5,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
-        },
-        {
-          "name": "Max Potion",
-          "count": 10,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
-        }
-      ],
-      "silphco_price": 5.5
-    },
-    {
-      "box_name": "GO Pass Deluxe: Tropical Paradise",
-      "in_store_price": 4.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w384.webp",
-      "items": [
-        {
-          "name": "GO Pass Deluxe: Tropical Paradise",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0262-31c1e2c017e8/w128.webp"
         },
         {
           "name": "Ultra Ball",
