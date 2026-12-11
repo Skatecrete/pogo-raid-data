@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 21:54:46",
+  "last_updated": "2026-12-11 13:29:06",
   "debuts": [
     {
       "event_name": "Winter Holiday 2026",
@@ -23,6 +23,20 @@
         "Rolycoly": "https://www.serebii.net/pokemongo/pokemon/shiny/837.png",
         "Carkol": "https://www.serebii.net/pokemongo/pokemon/shiny/838.png",
         "Coalossal": "https://www.serebii.net/pokemongo/pokemon/shiny/839.png"
+      },
+      "event_type": "global"
+    },
+    {
+      "event_name": "Minior Showers - Geminids",
+      "event_date": "December 11th - December 16th 2026",
+      "new_pokemon": [
+        "Minior (Red Core)",
+        "Minior (Blue Core)"
+      ],
+      "new_shiny": [],
+      "pokemon_images": {
+        "Minior (Red Core)": "https://www.serebii.net/pokemongo/pokemon/774-r.png",
+        "Minior (Blue Core)": "https://www.serebii.net/pokemongo/pokemon/774-b.png"
       },
       "event_type": "global"
     },
