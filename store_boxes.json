@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19 21:07:52",
+  "last_updated": "2026-12-20 04:41:31",
   "error": false,
-  "total": 5,
+  "total": 4,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -111,24 +111,6 @@
         }
       ],
       "silphco_price": 5.0
-    },
-    {
-      "box_name": "Clone Special Raid Day Ultra Ticket Box",
-      "in_store_price": 4.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.2-96c0427111f5/w384.webp",
-      "items": [
-        {
-          "name": "Clone Special Raid Day Ticket",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_03-f0541b3edcf1/w128.webp"
-        },
-        {
-          "name": "Premium Battle Pass",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
-        }
-      ],
-      "silphco_price": 3.0
     },
     {
       "box_name": "Pok\u00e9mon GO Tour 2027 Ultra Ticket Box",
