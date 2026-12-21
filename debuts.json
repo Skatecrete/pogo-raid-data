@@ -1,6 +1,41 @@
 {
-  "last_updated": "2026-12-21 14:07:12",
+  "last_updated": "2026-12-21 23:59:41",
   "debuts": [
+    {
+      "event_name": "Gone Fishing",
+      "event_date": "January 19th - January 25th 2027",
+      "new_pokemon": [
+        "Wishiwashi (Solo Form)",
+        "Wishiwashi (School Form)"
+      ],
+      "new_shiny": [
+        "Tatsugiri (Curly Form)",
+        "Tatsugiri (Droopy Form)",
+        "Tatsugiri (Stretchy Form)"
+      ],
+      "pokemon_images": {
+        "Wishiwashi (Solo Form)": "https://www.serebii.net/pokemongo/pokemon/746.png",
+        "Wishiwashi (School Form)": "https://www.serebii.net/pokemongo/pokemon/746-s.png",
+        "Tatsugiri (Curly Form)": "https://www.serebii.net/pokemongo/pokemon/shiny/978.png",
+        "Tatsugiri (Droopy Form)": "https://www.serebii.net/pokemongo/pokemon/shiny/978-d.png",
+        "Tatsugiri (Stretchy Form)": "https://www.serebii.net/pokemongo/pokemon/shiny/978-s.png"
+      },
+      "event_type": "global"
+    },
+    {
+      "event_name": "Winter Marathon: Warming Up",
+      "event_date": "January 5th - January 11th 2027",
+      "new_pokemon": [],
+      "new_shiny": [
+        "Clobbopus",
+        "Grapploct"
+      ],
+      "pokemon_images": {
+        "Clobbopus": "https://www.serebii.net/pokemongo/pokemon/shiny/852.png",
+        "Grapploct": "https://www.serebii.net/pokemongo/pokemon/shiny/853.png"
+      },
+      "event_type": "global"
+    },
     {
       "event_name": "Winter Holiday 2026",
       "event_date": "December 22nd - December 28th 2026",
