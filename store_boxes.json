@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21 14:52:32",
+  "last_updated": "2026-12-22 00:20:44",
   "error": false,
-  "total": 4,
+  "total": 8,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -40,6 +40,39 @@
         }
       ],
       "silphco_price": 6.0
+    },
+    {
+      "box_name": "GO Pass Deluxe: Winter Holiday",
+      "in_store_price": 4.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.small.1-7b84574d59ea/w384.webp",
+      "items": [
+        {
+          "name": "GO Pass Deluxe: Winter Holiday",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0264-31c1e2c017e8/w128.webp"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": 10,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
+        },
+        {
+          "name": "Max Revive",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
+        },
+        {
+          "name": "Premium Battle Pass",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
+        },
+        {
+          "name": "Max Potion",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
+        }
+      ],
+      "silphco_price": 3.0
     },
     {
       "box_name": "GO Pass Deluxe: December Ultra Box",
@@ -111,6 +144,100 @@
         }
       ],
       "silphco_price": 5.0
+    },
+    {
+      "box_name": "GO Pass Deluxe: Winter Holiday + 6 Ranks",
+      "in_store_price": 6.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.medium.1-5dc088785422/w384.webp",
+      "items": [
+        {
+          "name": "GO Pass Deluxe: Winter Holiday",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0264-31c1e2c017e8/w128.webp"
+        },
+        {
+          "name": "+6 Ranks",
+          "count": 600,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_03-4519eced2d84/w128.webp"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": 10,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
+        },
+        {
+          "name": "Max Revive",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
+        },
+        {
+          "name": "Premium Battle Pass",
+          "count": 2,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
+        },
+        {
+          "name": "Max Potion",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
+        }
+      ],
+      "silphco_price": 4.5
+    },
+    {
+      "box_name": "Chingling Hatch Day Premium Timed Research Ultra Ticket Box",
+      "in_store_price": 1.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/ultra-hatch-box-0723-39af50aec453/w384.webp",
+      "items": [
+        {
+          "name": "Chingling Hatch Day Premium Timed Research Ticket",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_04-e50a2f082e22/w128.webp"
+        },
+        {
+          "name": "Lucky Egg",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_lucky_egg-feaf5f82a636/w128.webp"
+        }
+      ],
+      "silphco_price": 1.5
+    },
+    {
+      "box_name": "GO Pass Deluxe: Winter Holiday Ultra Box",
+      "in_store_price": 8.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/bundle.general1.large.1-39af50aec453/w384.webp",
+      "items": [
+        {
+          "name": "GO Pass Deluxe: Winter Holiday",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/badge_event_0264-31c1e2c017e8/w128.webp"
+        },
+        {
+          "name": "+6 Ranks",
+          "count": 600,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_pass_point_live_ops_03-4519eced2d84/w128.webp"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": 20,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
+        },
+        {
+          "name": "Max Revive",
+          "count": 10,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_revive-7998834abd5d/w128.webp"
+        },
+        {
+          "name": "Premium Battle Pass",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_paid_raid_ticket-583080af6a8c/w128.webp"
+        },
+        {
+          "name": "Max Potion",
+          "count": 10,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_max_potion-a3caeba9993f/w128.webp"
+        }
+      ],
+      "silphco_price": 5.5
     },
     {
       "box_name": "Pok\u00e9mon GO Tour 2027 Ultra Ticket Box",
