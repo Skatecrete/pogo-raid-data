@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26 12:48:33",
+  "last_updated": "2026-12-26 21:38:13",
   "error": false,
-  "total": 8,
+  "total": 7,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -182,24 +182,6 @@
         }
       ],
       "silphco_price": 4.5
-    },
-    {
-      "box_name": "Chingling Hatch Day Premium Timed Research Ultra Ticket Box",
-      "in_store_price": 1.99,
-      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/ultra-hatch-box-0723-39af50aec453/w384.webp",
-      "items": [
-        {
-          "name": "Chingling Hatch Day Premium Timed Research Ticket",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_04-e50a2f082e22/w128.webp"
-        },
-        {
-          "name": "Lucky Egg",
-          "count": 1,
-          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_lucky_egg-feaf5f82a636/w128.webp"
-        }
-      ],
-      "silphco_price": 1.5
     },
     {
       "box_name": "GO Pass Deluxe: Winter Holiday Ultra Box",
