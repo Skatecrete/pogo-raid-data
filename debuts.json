@@ -1,6 +1,37 @@
 {
-  "last_updated": "2026-12-27 21:51:09",
+  "last_updated": "2026-12-28 04:35:09",
   "debuts": [
+    {
+      "event_name": "GO Tour Alola Global",
+      "event_date": "February 27th - 28th 2027",
+      "new_pokemon": [
+        "Type: Null",
+        "Silvally",
+        "Pikachu (Elio's Cap)",
+        "Pikachu (Selene's Beanie)",
+        "Pikachu (Elio's Hat)",
+        "Pikachu (Selene's Hat)"
+      ],
+      "new_shiny": [
+        "Comfey",
+        "Type: Null",
+        "Silvally",
+        "Poipole",
+        "Naganadel"
+      ],
+      "pokemon_images": {
+        "Type: Null": "https://www.serebii.net/pokemongo/pokemon/shiny/772.png",
+        "Silvally": "https://www.serebii.net/pokemongo/pokemon/shiny/773.png",
+        "Pikachu (Elio's Cap)": "https://www.serebii.net/pokemongo/pokemon/025-smelio.png",
+        "Pikachu (Selene's Beanie)": "https://www.serebii.net/pokemongo/pokemon/025-smselene.png",
+        "Pikachu (Elio's Hat)": "https://www.serebii.net/pokemongo/pokemon/025-usmelio.png",
+        "Pikachu (Selene's Hat)": "https://www.serebii.net/pokemongo/pokemon/025-usmselene.png",
+        "Comfey": "https://www.serebii.net/pokemongo/pokemon/shiny/764.png",
+        "Poipole": "https://www.serebii.net/pokemongo/pokemon/shiny/803.png",
+        "Naganadel": "https://www.serebii.net/pokemongo/pokemon/shiny/804.png"
+      },
+      "event_type": "global"
+    },
     {
       "event_name": "Gone Fishing",
       "event_date": "January 19th - January 25th 2027",
