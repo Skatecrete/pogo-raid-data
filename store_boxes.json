@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28 16:13:19",
+  "last_updated": "2026-12-29 01:43:18",
   "error": false,
-  "total": 7,
+  "total": 8,
   "boxes": [
     {
       "box_name": "GO Pass Deluxe: December + 10 Ranks",
@@ -144,6 +144,24 @@
         }
       ],
       "silphco_price": 5.0
+    },
+    {
+      "box_name": "Treecko Community Day Classic Ultra Ticket Box",
+      "in_store_price": 1.99,
+      "box_image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/web-ultra-cd-ticket-box-08cbdb63e7bf/w384.webp",
+      "items": [
+        {
+          "name": "Treecko Community Day Classic Ticket",
+          "count": 1,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_event_ticket_s25_2026_05-51c2e97a489c/w128.webp"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": 5,
+          "image": "https://assets.pgo.webstore.nianticlabs.com/pgo/image_variants/v1/sku_assets/item_ultra_ball-cbbb04b4daf8/w128.webp"
+        }
+      ],
+      "silphco_price": 1.5
     },
     {
       "box_name": "GO Pass Deluxe: Winter Holiday + 6 Ranks",
